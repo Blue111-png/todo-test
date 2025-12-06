@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do-List</title>
+    <link href="styles.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@flaticon/flaticon-uicons/css/all/all.css">
+</head>
+<body>
+    <h1>Blue To-Do</h1>
+    <div class="parent">
+    <div class="add-task-div">
+    <button id="add-task-btn"><span><i class="fi fi-rr-square-plus"></i></span> Add Task</button>
+     <h2>Task List</h2>
+    <div class="hidden" id="container">
+    
+    <form class="hidden" id="form">
+        <button id="close-form-btn" type="button">close</button>
+        <label for="title-input" >Title:
+            <input type="text" id="title-input" required>
+        </label><br>
+         <label for="date-input">Date
+            <input type="datetime-local" id="date-input">
+        </label><br>
+         <label for="description-input">Description
+            <textarea id="description-input" cols="15" rows="5" required></textarea>
+        </label>
+        <button type="submit" class="create-or-update-task-btn">Create Task</button>
+    </form>
+    <dialog id="dialog-msg">
+        <form method="dialog">
+            <p>Do you want to discard save changes?</p>
+            <button type="button"  id="yes">Yes</button>
+            <button type="button" id="no">No</button>
+        </form>
+    </dialog>
+    
+    </div>
+   
+    <div id="task-container" class=""></div>
+    </div>
+    <div id="auto-container">
+         <button id="today-task-btn">filter today's task</button>
+        <p>Hello, welcome to blue To-Do.
+            Have fun creating activities to catch up with in the 
+        future..<br>Use the Add Task button above to create task
+    or use the Auto generate task button below to auto
+generate task...feel free to edit as you see fit.</p>
+<button id="auto-button"><i class="fi fi-rs-magic-wand"></i> Auto Generate</button>
+   
+</div>
+</div>
+<dialog id="generate-dialog-msg">
+        <form method="dialog">
+            <p>How many task do you want to create?</p>
+            <input type="number" id="dialog-input">
+            <button type="button"  id="dialog-create">Create</button>
+            <button type="button" id="close-generate-dialog">Cancel</button>
+        </form>
+    </dialog>
+    <script src="script.js"></script>
+</body>
+</html>
